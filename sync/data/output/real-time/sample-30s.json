@@ -1,0 +1,243 @@
+{
+  "text": "This is a LibriVox recording. All LibriVox recordings are in the public domain. For more information and to find out how you can volunteer, please visit librivox.org. That's L-I-B-R-I-V-O-X dot org. Recording by Annie Coleman in St. Louis, Missouri.",
+  "words": [
+    {
+      "text": "This",
+      "start": 3240,
+      "end": 3643,
+      "confidence": 0.998535040471345
+    },
+    {
+      "text": "is",
+      "start": 3653,
+      "end": 3857,
+      "confidence": 0.9999881984200047
+    },
+    {
+      "text": "a",
+      "start": 3867,
+      "end": 3937,
+      "confidence": 0.9999947548186582
+    },
+    {
+      "text": "LibriVox",
+      "start": 3947,
+      "end": 4776,
+      "confidence": 0.9997923779189389
+    },
+    {
+      "text": "recording.",
+      "start": 4786,
+      "end": 5470,
+      "confidence": 0.9999305051607613
+    },
+    {
+      "text": "All",
+      "start": 6200,
+      "end": 6521,
+      "confidence": 0.999991297797926
+    },
+    {
+      "text": "LibriVox",
+      "start": 6531,
+      "end": 7368,
+      "confidence": 0.9999870063291556
+    },
+    {
+      "text": "recordings",
+      "start": 7378,
+      "end": 8144,
+      "confidence": 0.9999964237340748
+    },
+    {
+      "text": "are",
+      "start": 8154,
+      "end": 8454,
+      "confidence": 0.9999984502816872
+    },
+    {
+      "text": "in",
+      "start": 8464,
+      "end": 8582,
+      "confidence": 0.99999582769221
+    },
+    {
+      "text": "the",
+      "start": 8592,
+      "end": 8710,
+      "confidence": 0.9999983310727032
+    },
+    {
+      "text": "public",
+      "start": 8720,
+      "end": 9070,
+      "confidence": 0.9999846222381212
+    },
+    {
+      "text": "domain.",
+      "start": 9080,
+      "end": 9630,
+      "confidence": 0.9999145330693618
+    },
+    {
+      "text": "For",
+      "start": 10400,
+      "end": 10527,
+      "confidence": 0.9999897481064003
+    },
+    {
+      "text": "more",
+      "start": 10537,
+      "end": 10774,
+      "confidence": 0.9999953508594287
+    },
+    {
+      "text": "information",
+      "start": 10784,
+      "end": 11550,
+      "confidence": 0.9999926090786456
+    },
+    {
+      "text": "and",
+      "start": 12000,
+      "end": 12133,
+      "confidence": 0.9173387663279311
+    },
+    {
+      "text": "to",
+      "start": 12143,
+      "end": 12282,
+      "confidence": 0.9999949932351057
+    },
+    {
+      "text": "find",
+      "start": 12292,
+      "end": 12482,
+      "confidence": 0.9999974966112362
+    },
+    {
+      "text": "out",
+      "start": 12492,
+      "end": 12664,
+      "confidence": 0.9999946356109105
+    },
+    {
+      "text": "how",
+      "start": 12674,
+      "end": 12864,
+      "confidence": 0.9999961853172863
+    },
+    {
+      "text": "you",
+      "start": 12874,
+      "end": 13030,
+      "confidence": 0.9999979734461775
+    },
+    {
+      "text": "can",
+      "start": 13040,
+      "end": 13190,
+      "confidence": 0.9999924898711537
+    },
+    {
+      "text": "volunteer,",
+      "start": 13200,
+      "end": 14030,
+      "confidence": 0.9999126267435964
+    },
+    {
+      "text": "please",
+      "start": 14520,
+      "end": 14878,
+      "confidence": 0.9999933243243502
+    },
+    {
+      "text": "visit",
+      "start": 14888,
+      "end": 15230,
+      "confidence": 0.9999833109787883
+    },
+    {
+      "text": "librivox.org.",
+      "start": 15640,
+      "end": 17790,
+      "confidence": 0.9984428880381679
+    },
+    {
+      "text": "That's",
+      "start": 18360,
+      "end": 18830,
+      "confidence": 0.9999278822901012
+    },
+    {
+      "text": "L-I-B-R-I-V-O-X",
+      "start": 19000,
+      "end": 23670,
+      "confidence": 0.8719826763469304
+    },
+    {
+      "text": "dot",
+      "start": 24600,
+      "end": 25070,
+      "confidence": 0.9981345232942621
+    },
+    {
+      "text": "org.",
+      "start": 25240,
+      "end": 25710,
+      "confidence": 0.9973257725341437
+    },
+    {
+      "text": "Recording",
+      "start": 26840,
+      "end": 27550,
+      "confidence": 0.9996442868524509
+    },
+    {
+      "text": "by",
+      "start": 28040,
+      "end": 28241,
+      "confidence": 0.9999019003761905
+    },
+    {
+      "text": "Annie",
+      "start": 28251,
+      "end": 28603,
+      "confidence": 0.9998486271126596
+    },
+    {
+      "text": "Coleman",
+      "start": 28613,
+      "end": 29230,
+      "confidence": 0.9999505305908489
+    },
+    {
+      "text": "in",
+      "start": 29476,
+      "end": 29566,
+      "confidence": 0.995723021985318
+    },
+    {
+      "text": "St.",
+      "start": 29576,
+      "end": 29716,
+      "confidence": 0.9829425789369055
+    },
+    {
+      "text": "Louis,",
+      "start": 29726,
+      "end": 29845,
+      "confidence": 0.8257877925427716
+    },
+    {
+      "text": "Missouri.",
+      "start": 29855,
+      "end": 29950,
+      "confidence": 0.7351988757849071
+    }
+  ],
+  "confidence": 0.9825666214410671,
+  "audio_duration_ms": 30000,
+  "session_id": "61dca410-64a5-4b71-9e02-c3994a8cf237",
+  "request_time_ms": 232.0245989999421
+}

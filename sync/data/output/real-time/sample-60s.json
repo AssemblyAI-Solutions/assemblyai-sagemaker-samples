@@ -1,0 +1,663 @@
+{
+  "text": "This is a LibriVox recording. All LibriVox recordings are in the public domain. For more information and to find out how you can volunteer, please visit librivox.org. That's L-I-B-R-I-V-O-X dot org. Recording by Annie Coleman in St. Louis, Missouri, in November, 2005. Pride and Prejudice by Jane Austen. Chapter 1. It is a truth universally acknowledged that a single man in possession of a good fortune must be in want of a wife. However little known the feelings or views of such a man may be, on his first entering a neighbourhood, This truth is so well fixed in the minds of the surrounding families, that he is considered",
+  "words": [
+    {
+      "text": "This",
+      "start": 3240,
+      "end": 3643,
+      "confidence": 0.9991122028125418
+    },
+    {
+      "text": "is",
+      "start": 3653,
+      "end": 3857,
+      "confidence": 0.9999780659713836
+    },
+    {
+      "text": "a",
+      "start": 3867,
+      "end": 3937,
+      "confidence": 0.9999905825550351
+    },
+    {
+      "text": "LibriVox",
+      "start": 3947,
+      "end": 4776,
+      "confidence": 0.9994913450656094
+    },
+    {
+      "text": "recording.",
+      "start": 4786,
+      "end": 5470,
+      "confidence": 0.9999049978960831
+    },
+    {
+      "text": "All",
+      "start": 6200,
+      "end": 6521,
+      "confidence": 0.9999849798550975
+    },
+    {
+      "text": "LibriVox",
+      "start": 6531,
+      "end": 7368,
+      "confidence": 0.9999850990290664
+    },
+    {
+      "text": "recordings",
+      "start": 7378,
+      "end": 8144,
+      "confidence": 0.9999957084838796
+    },
+    {
+      "text": "are",
+      "start": 8154,
+      "end": 8454,
+      "confidence": 0.9999982118638471
+    },
+    {
+      "text": "in",
+      "start": 8464,
+      "end": 8582,
+      "confidence": 0.9999945164027223
+    },
+    {
+      "text": "the",
+      "start": 8592,
+      "end": 8710,
+      "confidence": 0.999997854237364
+    },
+    {
+      "text": "public",
+      "start": 8720,
+      "end": 9070,
+      "confidence": 0.9999707945761903
+    },
+    {
+      "text": "domain.",
+      "start": 9080,
+      "end": 9630,
+      "confidence": 0.9999135792678421
+    },
+    {
+      "text": "For",
+      "start": 10400,
+      "end": 10527,
+      "confidence": 0.9999839070045525
+    },
+    {
+      "text": "more",
+      "start": 10537,
+      "end": 10774,
+      "confidence": 0.9999952316511552
+    },
+    {
+      "text": "information",
+      "start": 10784,
+      "end": 11550,
+      "confidence": 0.9999909401759618
+    },
+    {
+      "text": "and",
+      "start": 12000,
+      "end": 12133,
+      "confidence": 0.8959993044977808
+    },
+    {
+      "text": "to",
+      "start": 12143,
+      "end": 12282,
+      "confidence": 0.9999918938339075
+    },
+    {
+      "text": "find",
+      "start": 12292,
+      "end": 12482,
+      "confidence": 0.9999974966112362
+    },
+    {
+      "text": "out",
+      "start": 12492,
+      "end": 12665,
+      "confidence": 0.9999938011552556
+    },
+    {
+      "text": "how",
+      "start": 12675,
+      "end": 12864,
+      "confidence": 0.9999953508594287
+    },
+    {
+      "text": "you",
+      "start": 12874,
+      "end": 13030,
+      "confidence": 0.9999977350285647
+    },
+    {
+      "text": "can",
+      "start": 13040,
+      "end": 13190,
+      "confidence": 0.9999903441405488
+    },
+    {
+      "text": "volunteer,",
+      "start": 13200,
+      "end": 14030,
+      "confidence": 0.9998721038731248
+    },
+    {
+      "text": "please",
+      "start": 14520,
+      "end": 14879,
+      "confidence": 0.9999915362117302
+    },
+    {
+      "text": "visit",
+      "start": 14889,
+      "end": 15230,
+      "confidence": 0.9999794964234012
+    },
+    {
+      "text": "librivox.org.",
+      "start": 15640,
+      "end": 17790,
+      "confidence": 0.9979874767481014
+    },
+    {
+      "text": "That's",
+      "start": 18360,
+      "end": 18830,
+      "confidence": 0.9997253994571834
+    },
+    {
+      "text": "L-I-B-R-I-V-O-X",
+      "start": 19000,
+      "end": 23670,
+      "confidence": 0.8490225912829779
+    },
+    {
+      "text": "dot",
+      "start": 24600,
+      "end": 25070,
+      "confidence": 0.9986215783450174
+    },
+    {
+      "text": "org.",
+      "start": 25160,
+      "end": 25710,
+      "confidence": 0.9962664525491713
+    },
+    {
+      "text": "Recording",
+      "start": 26840,
+      "end": 27946,
+      "confidence": 0.9656743077916423
+    },
+    {
+      "text": "by",
+      "start": 27956,
+      "end": 28241,
+      "confidence": 0.9999688873432871
+    },
+    {
+      "text": "Annie",
+      "start": 28251,
+      "end": 28603,
+      "confidence": 0.9995694822610254
+    },
+    {
+      "text": "Coleman",
+      "start": 28613,
+      "end": 29412,
+      "confidence": 0.9996791915472454
+    },
+    {
+      "text": "in",
+      "start": 29422,
+      "end": 29710,
+      "confidence": 0.7094000978513912
+    },
+    {
+      "text": "St.",
+      "start": 29720,
+      "end": 29899,
+      "confidence": 0.9800940944959033
+    },
+    {
+      "text": "Louis,",
+      "start": 29909,
+      "end": 30224,
+      "confidence": 0.9998887888894707
+    },
+    {
+      "text": "Missouri,",
+      "start": 30234,
+      "end": 31494,
+      "confidence": 0.5502422555993174
+    },
+    {
+      "text": "in",
+      "start": 31504,
+      "end": 31814,
+      "confidence": 0.9995846090373124
+    },
+    {
+      "text": "November,",
+      "start": 31824,
+      "end": 32710,
+      "confidence": 0.6702439935630794
+    },
+    {
+      "text": "2005.",
+      "start": 32720,
+      "end": 34350,
+      "confidence": 0.999821688446509
+    },
+    {
+      "text": "Pride",
+      "start": 37640,
+      "end": 38030,
+      "confidence": 0.9998985631837561
+    },
+    {
+      "text": "and",
+      "start": 38040,
+      "end": 38210,
+      "confidence": 0.9999902249342363
+    },
+    {
+      "text": "Prejudice",
+      "start": 38220,
+      "end": 38910,
+      "confidence": 0.999993205103017
+    },
+    {
+      "text": "by",
+      "start": 39120,
+      "end": 39217,
+      "confidence": 0.9544496106542133
+    },
+    {
+      "text": "Jane",
+      "start": 39227,
+      "end": 39590,
+      "confidence": 0.9999421868356455
+    },
+    {
+      "text": "Austen.",
+      "start": 39600,
+      "end": 40190,
+      "confidence": 0.9929815562233271
+    },
+    {
+      "text": "Chapter",
+      "start": 41000,
+      "end": 41540,
+      "confidence": 0.9999198977744738
+    },
+    {
+      "text": "1.",
+      "start": 41550,
+      "end": 41790,
+      "confidence": 0.9998208597034647
+    },
+    {
+      "text": "It",
+      "start": 42720,
+      "end": 42790,
+      "confidence": 0.9998833077248993
+    },
+    {
+      "text": "is",
+      "start": 42800,
+      "end": 42977,
+      "confidence": 0.99999582769221
+    },
+    {
+      "text": "a",
+      "start": 42987,
+      "end": 43057,
+      "confidence": 0.9999866487378297
+    },
+    {
+      "text": "truth",
+      "start": 43067,
+      "end": 43340,
+      "confidence": 0.9999960661089132
+    },
+    {
+      "text": "universally",
+      "start": 43350,
+      "end": 43976,
+      "confidence": 0.9974587336333076
+    },
+    {
+      "text": "acknowledged",
+      "start": 43986,
+      "end": 44910,
+      "confidence": 0.9998616171657796
+    },
+    {
+      "text": "that",
+      "start": 45041,
+      "end": 45163,
+      "confidence": 0.6968095634137974
+    },
+    {
+      "text": "a",
+      "start": 45173,
+      "end": 45229,
+      "confidence": 0.9999930859092101
+    },
+    {
+      "text": "single",
+      "start": 45239,
+      "end": 45590,
+      "confidence": 0.9999927282861518
+    },
+    {
+      "text": "man",
+      "start": 45600,
+      "end": 45766,
+      "confidence": 0.9999982118638471
+    },
+    {
+      "text": "in",
+      "start": 45776,
+      "end": 45871,
+      "confidence": 0.9808190577078538
+    },
+    {
+      "text": "possession",
+      "start": 45881,
+      "end": 46403,
+      "confidence": 0.9999467162860101
+    },
+    {
+      "text": "of",
+      "start": 46413,
+      "end": 46577,
+      "confidence": 0.999998927117538
+    },
+    {
+      "text": "a",
+      "start": 46587,
+      "end": 46662,
+      "confidence": 0.9999383725953737
+    },
+    {
+      "text": "good",
+      "start": 46672,
+      "end": 46877,
+      "confidence": 0.9999971389852362
+    },
+    {
+      "text": "fortune",
+      "start": 46887,
+      "end": 47550,
+      "confidence": 0.9999973774024795
+    },
+    {
+      "text": "must",
+      "start": 47720,
+      "end": 48102,
+      "confidence": 0.9906200231126848
+    },
+    {
+      "text": "be",
+      "start": 48112,
+      "end": 48294,
+      "confidence": 0.9999897481064003
+    },
+    {
+      "text": "in",
+      "start": 48304,
+      "end": 48470,
+      "confidence": 0.9999893904859
+    },
+    {
+      "text": "want",
+      "start": 48480,
+      "end": 48738,
+      "confidence": 0.9999645960934689
+    },
+    {
+      "text": "of",
+      "start": 48748,
+      "end": 48897,
+      "confidence": 0.9999964237340748
+    },
+    {
+      "text": "a",
+      "start": 48907,
+      "end": 48998,
+      "confidence": 0.9999917746265009
+    },
+    {
+      "text": "wife.",
+      "start": 49008,
+      "end": 49470,
+      "confidence": 0.9886772063639089
+    },
+    {
+      "text": "However",
+      "start": 50120,
+      "end": 50525,
+      "confidence": 0.9999706753740273
+    },
+    {
+      "text": "little",
+      "start": 50535,
+      "end": 50841,
+      "confidence": 0.9999945164027223
+    },
+    {
+      "text": "known",
+      "start": 50851,
+      "end": 51076,
+      "confidence": 0.9967471421931464
+    },
+    {
+      "text": "the",
+      "start": 51086,
+      "end": 51205,
+      "confidence": 0.9999970197767496
+    },
+    {
+      "text": "feelings",
+      "start": 51215,
+      "end": 51606,
+      "confidence": 0.9999636424897494
+    },
+    {
+      "text": "or",
+      "start": 51616,
+      "end": 51739,
+      "confidence": 0.9994652747994319
+    },
+    {
+      "text": "views",
+      "start": 51749,
+      "end": 52081,
+      "confidence": 0.9993245399028498
+    },
+    {
+      "text": "of",
+      "start": 52091,
+      "end": 52220,
+      "confidence": 0.9999917746265009
+    },
+    {
+      "text": "such",
+      "start": 52230,
+      "end": 52449,
+      "confidence": 0.9999945164027223
+    },
+    {
+      "text": "a",
+      "start": 52459,
+      "end": 52511,
+      "confidence": 0.9999482658453687
+    },
+    {
+      "text": "man",
+      "start": 52521,
+      "end": 52750,
+      "confidence": 0.9999890328655274
+    },
+    {
+      "text": "may",
+      "start": 52760,
+      "end": 52966,
+      "confidence": 0.9999115545331495
+    },
+    {
+      "text": "be,",
+      "start": 52976,
+      "end": 53270,
+      "confidence": 0.8653963119082988
+    },
+    {
+      "text": "on",
+      "start": 53280,
+      "end": 53542,
+      "confidence": 0.999796908631066
+    },
+    {
+      "text": "his",
+      "start": 53552,
+      "end": 53710,
+      "confidence": 0.9999383725953737
+    },
+    {
+      "text": "first",
+      "start": 53720,
+      "end": 54002,
+      "confidence": 0.9999636424897494
+    },
+    {
+      "text": "entering",
+      "start": 54012,
+      "end": 54363,
+      "confidence": 0.9998324198246163
+    },
+    {
+      "text": "a",
+      "start": 54373,
+      "end": 54407,
+      "confidence": 0.9763725200808538
+    },
+    {
+      "text": "neighbourhood,",
+      "start": 54417,
+      "end": 55230,
+      "confidence": 0.4459328723411275
+    },
+    {
+      "text": "This",
+      "start": 55410,
+      "end": 55627,
+      "confidence": 0.9972667504099927
+    },
+    {
+      "text": "truth",
+      "start": 55637,
+      "end": 55932,
+      "confidence": 0.9999226391540047
+    },
+    {
+      "text": "is",
+      "start": 55942,
+      "end": 56120,
+      "confidence": 0.9998566117939461
+    },
+    {
+      "text": "so",
+      "start": 56130,
+      "end": 56320,
+      "confidence": 0.9996956321370843
+    },
+    {
+      "text": "well",
+      "start": 56330,
+      "end": 56587,
+      "confidence": 0.9999610200823912
+    },
+    {
+      "text": "fixed",
+      "start": 56597,
+      "end": 56720,
+      "confidence": 0.9997475784571056
+    },
+    {
+      "text": "in",
+      "start": 56930,
+      "end": 57160,
+      "confidence": 0.9985377743197786
+    },
+    {
+      "text": "the",
+      "start": 57170,
+      "end": 57303,
+      "confidence": 0.9999814036965474
+    },
+    {
+      "text": "minds",
+      "start": 57313,
+      "end": 57603,
+      "confidence": 0.9999670993193821
+    },
+    {
+      "text": "of",
+      "start": 57613,
+      "end": 57705,
+      "confidence": 0.9999850990607846
+    },
+    {
+      "text": "the",
+      "start": 57715,
+      "end": 57811,
+      "confidence": 0.9984529148206611
+    },
+    {
+      "text": "surrounding",
+      "start": 57821,
+      "end": 58324,
+      "confidence": 0.9999768739326302
+    },
+    {
+      "text": "families,",
+      "start": 58334,
+      "end": 58840,
+      "confidence": 0.806744393758768
+    },
+    {
+      "text": "that",
+      "start": 59354,
+      "end": 59430,
+      "confidence": 0.999774149413893
+    },
+    {
+      "text": "he",
+      "start": 59440,
+      "end": 59532,
+      "confidence": 0.9995512592872573
+    },
+    {
+      "text": "is",
+      "start": 59542,
+      "end": 59620,
+      "confidence": 0.996926958808132
+    },
+    {
+      "text": "considered",
+      "start": 59630,
+      "end": 59950,
+      "confidence": 0.9110750732631167
+    }
+  ],
+  "confidence": 0.974318723459229,
+  "audio_duration_ms": 60000,
+  "session_id": "6778bd9c-3786-42dc-bfce-1af54492ec38",
+  "request_time_ms": 270.8938719999878
+}
