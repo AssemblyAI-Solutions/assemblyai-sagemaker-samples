@@ -1,9 +1,9 @@
 ---
 name: assemblyai-sagemaker
-description: Use when deploying, calling, scaling or troubleshooting AssemblyAI-STT-3.7-Realtime-Agent or Universal-3.6 Pro speech-to-text on Amazon SageMaker AI from their AWS Marketplace model packages. Covers creating the model, endpoint configuration and endpoint; streaming audio with InvokeEndpointWithBidirectionalStream; transcribing files with InvokeEndpoint or batch transform; auto scaling; and debugging endpoints that fail to start, hanging streams, 424s, ModelStreamError, and error codes 3005, 3006 or 3007.
+description: Use when deploying, calling, scaling or troubleshooting AssemblyAI-STT-3.7-Realtime-Agent, Universal-3.6 Pro or AssemblyAI Speech-to-Text (Sync) on Amazon SageMaker AI from their AWS Marketplace model packages. Covers creating the model, endpoint configuration and endpoint; streaming audio with InvokeEndpointWithBidirectionalStream; transcribing files with InvokeEndpoint or batch transform; auto scaling; and debugging endpoints that fail to start, hanging streams, 424s, ModelStreamError, and error codes 3005, 3006 or 3007.
 metadata:
   author: assemblyai
-  version: "1.1"
+  version: "1.2"
 ---
 
 # AssemblyAI streaming speech-to-text on Amazon SageMaker
@@ -11,6 +11,8 @@ metadata:
 AssemblyAI-STT-3.7-Realtime-Agent and Universal-3.6 Pro each run as an AWS Marketplace model package in the customer's own AWS account. An endpoint serves the model in the package it was deployed from; ask the user which model they subscribed to. A stream is one SageMaker `InvokeEndpointWithBidirectionalStream` request that carries AssemblyAI's v3 streaming protocol (`Begin`, `Turn`, `Termination`, `Error`). Authentication is AWS IAM (SigV4), not an AssemblyAI API key.
 
 The full guide is at `https://www.assemblyai.com/docs/self-hosted/sagemaker/streaming`; fetch it as Markdown from `https://www.assemblyai.com/docs/self-hosted/sagemaker/streaming.md`. Copy code from that page instead of writing SageMaker streaming code from memory: the streaming SDK is new, experimental and easy to get wrong.
+
+**Recorded files only?** AssemblyAI Speech-to-Text (Sync) is a separate listing with its own settings: no streaming, one file per request. If the user subscribed to it, follow **Before creating anything** and then [Sync](#sync), and skip the streaming sections: their instance types, AMI and request format don't apply.
 
 ## Before creating anything
 
@@ -99,6 +101,18 @@ Use the `stream.py` in the guide's **Stream audio** section. The rules it follow
 ## Transcribe files
 
 `InvokeEndpoint` on the same endpoint returns every turn at once (`text`, `turns`, `words`). `ContentType` is any `audio/*` (WAV, FLAC, OGG, MP3), `audio/l16` (raw PCM, set `sample_rate`), or `application/json` (`{"audio": "<base64>", "config": {...}}`). Pass options as JSON in `CustomAttributes` (1,024 characters at most). SageMaker allows 60 seconds per request, so use batch transform for long files: `ml.g6e.xlarge` for AssemblyAI-STT-3.7-Realtime-Agent or `ml.g5.2xlarge` for Universal-3.6 Pro, `SplitType` `None`, `TransformAmiVersion` `al2-ami-sagemaker-batch-gpu-535`, and no `Environment`. Batch transform details: the README in the samples repository's folder for the model, `https://github.com/AssemblyAI-Solutions/assemblyai-sagemaker-samples` (`stt-3-7-realtime-agent/` or `universal-3-6-pro-streaming/`).
+
+## Sync
+
+For the AssemblyAI Speech-to-Text (Sync) model package. Scripts and the full specification: `sync/` in `https://github.com/AssemblyAI-Solutions/assemblyai-sagemaker-samples`.
+
+- **Real-time:** `ml.g7e.2xlarge` (recommended), `ml.g6e.2xlarge` or `ml.g7.2xlarge`. Same calls as **Deploy**, with both timeouts at 1,800 seconds and no `InferenceAmiVersion`.
+- **Request:** `InvokeEndpoint` with the audio as the body and its type as `ContentType` (WAV, MP3, FLAC, Ogg, M4A, AAC, WebM). Options are JSON in `CustomAttributes` (1,024 characters at most; use multipart `config` and `audio` parts for more). In a JSON body the audio field is `audio_b64`, not `audio`.
+- **Response:** `text`, `words`, `confidence`; no `turns`. Word times need `{"timestamps": true}`. Set `language_code` for audio that isn't English; with the wrong language the model can return a translation. `speaker_labels` gets a 400.
+- **Limits:** 60 minutes of audio; real-time 25 MB and 60 seconds. An hour of audio fits as Opus, not as WAV.
+- **Batch transform:** `ml.g6e.xlarge`, `BatchStrategy` `SingleRecord`, `SplitType` `None`, `TransformAmiVersion` `al2-ami-sagemaker-batch-gpu-535`, `MaxConcurrentTransforms` 3 with `MaxPayloadInMB` 33 (1 and 100 for files over 33 MB; a file over the limit fails the job). Audio files run with default options; to set options, store each file as `{"audio_b64": ..., "content_type": ..., "config": {...}}` and set `ContentType` to `application/json`.
+- **Billing:** real-time per hour of audio; batch per machine hour, including about 15 minutes of startup, so prefer one large job. `ConsumedUnits` is in namespace `AssemblyAI/Universal-3.6-Pro-Sync`.
+- Asynchronous Inference isn't supported for Marketplace models. Use batch transform.
 
 ## Scale and monitor
 
